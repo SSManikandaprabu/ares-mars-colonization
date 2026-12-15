@@ -1,12 +1,5 @@
 # ARES // The Next Home Is Waiting
 
-[![Next.js](https://img.shields.io/badge/Next.js-14.2-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.3-blue?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind-3.4-38B2AC?style=for-the-badge&logo=tailwind-css)](https://tailwindcss.com/)
-[![Three.js](https://img.shields.io/badge/Three.js-r160-black?style=for-the-badge&logo=three.js)](https://threejs.org/)
-[![GSAP](https://img.shields.io/badge/GSAP-ScrollTrigger-green?style=for-the-badge&logo=greensock)](https://greensock.com/)
-[![Lenis](https://img.shields.io/badge/Lenis-Smooth_Scroll-orange?style=for-the-badge)](https://lenis.darkroom.engineering/)
-
 > **ARES** is an Awwwards Site-of-the-Day-level cinematic scroll experience for a fictional Mars colonization syndicate. Every pixel, transition, audio frequency, and interaction is engineered to feel calm, deliberate, documentary, and blistering fast.
 
 ---
@@ -34,7 +27,7 @@
 ## ⚡ Technical Architecture & Scroll Engine
 
 ### 1. 60–120 FPS Canvas Sequence Scrubbing (`CanvasVideoScrub`)
-Traditional `<video.currentTime>` scrubbing in browsers frequently drops frames, encounters keyframe decode latency, and locks GPU pipelines on Windows/Chromium.  
+Traditional `<video.currentTime>` scrubbing in browsers frequently drops frames, encounters keyframe decode latency, and locks GPU pipelines on Windows/Chromium.
 ARES solves this by implementing an **instantaneous 2D HTML5 Canvas image sequence scrubber**:
 - 72 high-density WebP sequence frames extracted per chapter (`/public/seq/clip-N/frame-*.webp`).
 - Preloaded in memory and rendered on canvas via `ctx.drawImage` synchronously mapped to GSAP ScrollTrigger scrub progress.
@@ -140,5 +133,5 @@ Or connect the GitHub repository directly to Vercel. Next.js 14 App Router, dyna
 
 ## 👨‍🚀 Credits
 
-**Fictional project by Mani**  
+**Fictional project by Mani**
 Built as a flagship portfolio piece demonstrating high-performance web graphics, smooth-scrolling engines, and immersive interactive design.
